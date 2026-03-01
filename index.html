@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahayak - Smart Dictation Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="main-container">
+        
+        <header class="header">
+            <h1>🎙️ Sahayak</h1>
+            <p>Smart Multilingual Dictation Tool</p>
+        </header>
+
+        <nav class="tabs" aria-label="Language Selector">
+            <button class="tab-btn active" onclick="changeLang('hi-IN', this)">🇮🇳 Hindi</button>
+            <button class="tab-btn" onclick="changeLang('en-US', this)">🇺🇸 English</button>
+            <button class="tab-btn" onclick="changeLang('ja-JP', this)">🇯🇵 Japanese</button>
+            <button class="tab-btn" onclick="changeLang('es-ES', this)">🇪🇸 Spanish</button>
+            <button class="tab-btn" onclick="changeLang('ko-KR', this)">🇰🇷 Korean</button>
+            <button class="tab-btn" onclick="changeLang('zh-CN', this)">🇨🇳 Chinese</button>
+        </nav>
+
+        <section class="display-area">
+            <div id="output-text" aria-live="polite">
+                The voice will be converted into text here...
+            </div>
+        </section>
+
+        <section class="controls">
+            <button id="toggle-btn" class="btn btn-start" onclick="handleMic()">🎤 Start</button>
+            <button class="btn btn-read" onclick="handleSpeak()">🔊 Read Out</button>
+            <button class="btn btn-reset" onclick="handleReset()">🗑️ Reset</button>
+        </section>
+
+        <footer class="footer">
+            <div id="status-label">Mode: Idle</div>
+            <button onclick="window.print()" class="export-pdf-btn">Export as PDF</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
